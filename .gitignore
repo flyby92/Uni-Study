@@ -1,0 +1,12 @@
+# Pubblica solo il sito definitivo: index + le quattro materie.
+# 1. Ignora tutto
+*
+# 2. Permetti a Git di attraversare le cartelle
+!*/
+# 3. Eccezioni: solo questi file vengono caricati
+!/.gitignore
+!/index.html
+!/Analisi1/Analisi1-input-output/output/web/Analisi1.html
+!/Chimica/Chimica-input-output/output/web/Chimica.html
+!/Fisica/Fisica-input-output/output/web/Fisica.html
+!/Geometria/Geometria-input-output/output/web/Geometria.html
